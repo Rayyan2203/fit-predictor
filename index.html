@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIT PREDICTOR — The world's largest exercise-specific predictive training system</title>
+<title>LYNE FRONT — WE SEE YOU.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -368,6 +368,68 @@ footer.site-footer{ padding:56px 0 40px; }
 .split-panel.panel-photo{ background-size:cover; background-position:center bottom; min-height:clamp(420px,42vw,640px); align-items:flex-end; padding-bottom:30px; }
 .panel-photo::before{ content:''; position:absolute; inset:0; background:linear-gradient(0deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.35) 28%, rgba(0,0,0,0) 50%); }
 #home-pill-1-content .caption-card .product-image{ aspect-ratio:16/9; }
+
+.modal-backdrop{ position:fixed; inset:0; background:rgba(0,0,0,0.55); z-index:400; display:none; align-items:center; justify-content:center; padding:16px; }
+.modal-backdrop.open{ display:flex; }
+.modal-backdrop .modal{ background:var(--bg); color:var(--ink); padding:32px; position:relative; width:100%; max-width:460px; border:1px solid var(--line); }
+.modal-backdrop .modal h3{ margin:0 0 6px; font-size:22px; }
+.modal-backdrop .modal .modal-sub{ margin:0 0 22px; color:var(--ink-soft); font-size:14px; }
+.modal-backdrop .modal-close{ position:absolute; top:12px; right:14px; background:none; border:none; font-size:26px; line-height:1; cursor:pointer; color:var(--ink-soft); }
+.modal-error{ color:#c0392b; }
+/* ---------- LYNE FRONT ---------- */
+.field textarea{ width:100%; background:var(--bg); border:1px solid var(--line); color:var(--ink); padding:12px 14px; border-radius:8px; font-size:14px; font-family:inherit; min-height:120px; resize:vertical; }
+.field textarea:focus{ outline:none; border-color:var(--green); box-shadow:0 0 0 4px var(--green-dim); }
+.lf-section{ padding:84px 0; }
+.lf-section.alt{ background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.lf-section.dark{ background:#0d0d0d; color:#fff; }
+.lf-section.dark p, .lf-section.dark li{ color:rgba(255,255,255,0.82); }
+.lf-wrap{ max-width:1100px; margin:0 auto; padding:0 28px; }
+.lf-tag{ display:inline-block; font-size:11.5px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--green-deep); margin-bottom:14px; }
+.lf-section.dark .lf-tag{ color:#7dc9a3; }
+.lf-section h2{ font-size:clamp(28px,4.4vw,52px); margin:0 0 18px; line-height:1.05; }
+.lf-section h3{ font-size:clamp(20px,2.4vw,28px); margin:34px 0 12px; }
+.lf-section p{ font-size:16px; line-height:1.7; color:var(--ink-soft); max-width:780px; margin:0 0 16px; }
+.lf-lead{ font-size:19px !important; color:var(--ink) !important; }
+.lf-section.dark .lf-lead{ color:#fff !important; }
+.lf-quote{ font-size:clamp(20px,2.6vw,30px); font-weight:700; line-height:1.35; border-left:3px solid var(--green); padding-left:20px; margin:26px 0; max-width:820px; }
+.lf-sign{ font-weight:800 !important; letter-spacing:0.08em; color:var(--ink) !important; margin:4px 0 !important; }
+.lf-stats{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:30px 0; }
+.lf-stat{ background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:24px; }
+.lf-stat .n{ font-size:clamp(28px,3.6vw,44px); font-weight:800; color:#fff; }
+.lf-stat .l{ font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:#7dc9a3; margin:6px 0 8px; }
+.lf-stat p{ font-size:13.5px !important; margin:0 !important; }
+.lf-cols{ display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
+.lf-list{ margin:0 0 16px; padding-left:20px; }
+.lf-list li{ font-size:15.5px; line-height:1.7; color:var(--ink-soft); margin-bottom:4px; }
+.lf-cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:26px; }
+.lf-card{ background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; }
+.lf-card h4{ margin:0 0 8px; font-size:16px; }
+.lf-card p{ font-size:14px !important; margin:0 !important; }
+.lf-chips{ display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+.lf-chip{ border:1px solid var(--line); background:var(--bg); border-radius:999px; padding:9px 16px; font-size:13.5px; font-weight:600; }
+.lf-section.dark .lf-chip{ background:transparent; border-color:rgba(255,255,255,0.25); color:#fff; }
+.lf-steps{ counter-reset:lf; list-style:none; padding:0; margin:22px 0 0; display:grid; gap:12px; max-width:780px; }
+.lf-steps li{ counter-increment:lf; display:flex; gap:16px; align-items:flex-start; font-size:16px; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+.lf-steps li::before{ content:counter(lf); flex:0 0 28px; height:28px; border-radius:50%; background:var(--green); color:#fff; font-weight:800; font-size:13px; display:flex; align-items:center; justify-content:center; }
+.lf-details{ margin-top:30px; border:1px solid var(--line); border-radius:14px; background:var(--bg); }
+.lf-details summary{ cursor:pointer; padding:20px 24px; font-weight:800; font-size:16px; list-style:none; }
+.lf-details summary::after{ content:'+'; float:right; font-size:22px; line-height:1; }
+.lf-details[open] summary::after{ content:'\2212'; }
+.lf-details .lf-body{ padding:4px 24px 28px; }
+.lf-details h4{ font-size:18px; margin:28px 0 10px; }
+.lf-details h5{ font-size:15px; margin:18px 0 6px; }
+.lf-details ul{ margin:0 0 14px; padding-left:20px; }
+.lf-details li{ font-size:15px; line-height:1.65; color:var(--ink-soft); }
+.lf-notice{ font-size:14px !important; font-weight:700; color:var(--ink) !important; background:var(--green-dim); border-radius:10px; padding:12px 16px; display:inline-block; }
+.lf-enq-grid{ display:grid; grid-template-columns:1fr 1.3fr; gap:48px; align-items:start; }
+.lf-contact{ margin-top:26px; display:grid; gap:14px; }
+.lf-contact a, .lf-contact div{ font-size:17px; font-weight:700; color:var(--ink); text-decoration:none; }
+.lf-contact small{ display:block; font-size:11.5px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-dim); margin-bottom:3px; }
+.lf-section.dark .lf-notice{ background:#fff; color:#0d0d0d !important; }
+.enq-status{ display:none; margin-top:14px; font-size:14px; line-height:1.55; background:var(--green-dim); border-radius:10px; padding:12px 14px; }
+.enq-modal{ max-width:520px; width:calc(100% - 32px); max-height:90vh; overflow:auto; }
+#lf-campaigns .caption-card .product-image{ aspect-ratio:16/9; }
+@media (max-width:900px){ .lf-stats,.lf-cards,.lf-cols,.lf-enq-grid{ grid-template-columns:1fr; } .lf-section{ padding:56px 0; } .lf-enq-grid{ gap:28px; } }
 .tile-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .gs-video-badge{ position:absolute; top:20px; right:20px; z-index:2; background:rgba(0,0,0,0.35); color:#fff; font-size:11px; padding:6px 10px; border-radius:999px; }
 .placeholder-slot{ position:relative; }
@@ -554,7 +616,7 @@ footer.site-footer{ padding:56px 0 40px; }
   <div class="top-bar-group" id="top-bar-group">
     <div class="promo-bar gs-gradient-bg" id="promo-bar">
       <div class="promo-track">
-        <a href="#/auth" class="promo-slide" id="promo-slide">Free to join — no card needed to start training</a>
+        <a href="#enquire" onclick="return goEnquire(event)" class="promo-slide" id="promo-slide">Lyne Front welcomes you to 2027</a>
       </div>
       <button class="promo-pause" id="promo-pause" onclick="togglePromoPause(event)" aria-label="Pause announcements">⏸</button>
     </div>
@@ -562,15 +624,15 @@ footer.site-footer{ padding:56px 0 40px; }
       <nav class="wrap">
         <div class="nav-links" id="public-nav-links">
           <a href="#/home" data-route="home">Home</a>
-          <a href="#/science" data-route="science">Science</a>
-          <a href="#/wearables" data-route="wearables">Wearables</a>
-          <a href="#/membership" data-route="membership">Membership</a>
+          <a href="#/home" data-route="services" onclick="openEnquiry('Services'); return false;">Services</a>
+          <a href="#/home" data-route="vos" onclick="openEnquiry('VOS'); return false;">VOS</a>
+          <a href="#/home" data-route="genesis" onclick="openEnquiry('Genesis Engine'); return false;">Genesis Engine</a>
         </div>
-        <a href="#/home" class="logo"><img src="data:image/png;base64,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" alt="Fit Predictor logo"><span>FIT PREDICTOR</span></a>
+        <a href="#/home" class="logo"><img src="data:image/png;base64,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" alt="Lyne Front logo"><span>LYNE FRONT</span></a>
         <div class="nav-right">
-          <button class="nav-icon-btn" onclick="handleWishlistIcon()" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5s-7.5-4.6-9.8-9.2C.6 7.7 2.3 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.7 4.7 13.6 3.7 15.6 4c3.3.5 5 3.7 3.4 7.3C16.7 15.9 12 20.5 12 20.5z"/></svg></button>
-          <button class="nav-icon-btn" onclick="handleBagIcon()" aria-label="Bag" style="position:relative;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 8V6a6 6 0 0 1 12 0v2M3 8h18l-1.5 12a2 2 0 0 1-2 2H6.5a2 2 0 0 1-2-2L3 8z"/></svg><span class="cart-badge" id="nav-cart-badge" style="display:none; position:absolute; top:-6px; right:-8px;">0</span></button>
-          <a href="#/auth" class="btn btn-green" id="nav-start">Start training</a>
+          <button class="nav-icon-btn" style="display:none" onclick="handleWishlistIcon()" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5s-7.5-4.6-9.8-9.2C.6 7.7 2.3 4.5 5.6 4c2-.3 3.9.7 5 2.3C11.7 4.7 13.6 3.7 15.6 4c3.3.5 5 3.7 3.4 7.3C16.7 15.9 12 20.5 12 20.5z"/></svg></button>
+          <button class="nav-icon-btn" style="display:none" onclick="handleBagIcon()" aria-label="Bag" style="position:relative;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 8V6a6 6 0 0 1 12 0v2M3 8h18l-1.5 12a2 2 0 0 1-2 2H6.5a2 2 0 0 1-2-2L3 8z"/></svg><span class="cart-badge" id="nav-cart-badge" style="display:none; position:absolute; top:-6px; right:-8px;">0</span></button>
+          <a href="#enquire" class="btn btn-green" id="nav-start" onclick="return goEnquire(event)">Start Now</a>
         </div>
       </nav>
     </header>
@@ -580,17 +642,17 @@ footer.site-footer{ padding:56px 0 40px; }
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <div class="logo"><img src="data:image/png;base64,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" alt="Fit Predictor logo"><span>FIT PREDICTOR</span></div>
-          <p style="color:var(--ink-soft); font-size:14px; margin-top:14px; max-width:230px; line-height:1.5;">The world's largest exercise-specific predictive training system.</p>
+          <div class="logo"><img src="data:image/png;base64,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" alt="Lyne Front logo"><span>LYNE FRONT</span></div>
+          <p style="color:var(--ink-soft); font-size:14px; margin-top:14px; max-width:230px; line-height:1.5;">Turning ideas into an operating business. WE SEE YOU.</p>
         </div>
-        <div><h4>Help</h4><ul><li><a href="#/home">FAQ</a></li><li><a href="#/home">Contact</a></li><li><a href="#/home">Support</a></li><li><a href="#/home">Terms</a></li></ul></div>
-        <div><h4>Training</h4><ul><li><a href="#/science">Science</a></li><li><a href="#/wearables">Wearables</a></li><li><a href="#/auth">Train</a></li><li><a href="#/membership">Membership</a></li></ul></div>
-        <div><h4>Company</h4><ul><li><a href="#/home">About</a></li><li><a href="#/home">Our team</a></li><li><a href="#/home">Careers</a></li></ul></div>
+        <div><h4>Help</h4><ul><li><a href="#enquire" onclick="return goEnquire(event)">Contact</a></li><li><a href="#enquire" onclick="return goEnquire(event)">Enquire now</a></li></ul></div>
+        <div><h4>Explore</h4><ul><li><a href="#/home" onclick="openEnquiry('Services'); return false;">Services</a></li><li><a href="#/home" onclick="openEnquiry('VOS'); return false;">VOS</a></li><li><a href="#/home" onclick="openEnquiry('Genesis Engine'); return false;">Genesis Engine</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="#/home" onclick="openEnquiry('Flexible Employment'); return false;">Flexible employment</a></li><li><a href="#/home" onclick="openEnquiry('General'); return false;">Get in touch</a></li></ul></div>
         <div><h4>Follow</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li><li><a href="#">TikTok</a></li><li><a href="#">Facebook</a></li></ul></div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Fit Predictor.</span>
-        <span class="mono">Preview build — payments not yet enabled</span>
+        <span>© 2026 Lyne Front.</span>
+        <span class="mono">WE SEE YOU.</span>
       </div>
     </div>
   </footer>
@@ -1039,7 +1101,7 @@ function saveProfile(profile){
 /* =====================================================
    ROUTER
 ===================================================== */
-const PUBLIC_ROUTES = ['home','science','wearables','membership','auth','wishlist'];
+const PUBLIC_ROUTES = ['home','auth','wishlist'];
 const APP_ROUTES = ['dashboard','train','shop','body','nutrition','injuries','friends','history','profile'];
 const SIDE_ICONS = {
   dashboard: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="12" width="8" height="9" rx="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5"/></svg>',
@@ -1150,18 +1212,18 @@ function computeCalorieTarget(profile){
    payment processor yet, so checkout doesn't charge a card.
 ===================================================== */
 const PRODUCTS = [
-  {id:'whey-protein', name:'Fit Predictor Whey Protein', category:'Supplements', price:34.99, tag:'Bestseller', blurb:'24g protein per serving. Chocolate, vanilla or unflavoured.', icon:'🥤'},
+  {id:'whey-protein', name:'Lyne Front Whey Protein', category:'Supplements', price:34.99, tag:'Bestseller', blurb:'24g protein per serving. Chocolate, vanilla or unflavoured.', icon:'🥤'},
   {id:'creatine', name:'Creatine Monohydrate', category:'Supplements', price:19.99, tag:'Bestseller', blurb:'5g pure creatine per serving, unflavoured, 100 servings.', icon:'💊'},
   {id:'pre-workout', name:'Pre-Workout Ignite', category:'Supplements', price:27.99, tag:'New', blurb:'Caffeine, beta-alanine and citrulline for training days.', icon:'⚡'},
   {id:'bcaa', name:'BCAA Recovery', category:'Supplements', price:22.99, tag:'', blurb:'Branch chain amino acids to sip on during training.', icon:'🧪'},
-  {id:'shaker', name:'Fit Predictor Shaker Bottle', category:'Equipment', price:8.99, tag:'', blurb:'700ml leak-proof shaker with mixing ball.', icon:'🍶'},
+  {id:'shaker', name:'Lyne Front Shaker Bottle', category:'Equipment', price:8.99, tag:'', blurb:'700ml leak-proof shaker with mixing ball.', icon:'🍶'},
   {id:'lifting-straps', name:'Lifting Straps', category:'Equipment', price:12.99, tag:'', blurb:'Cotton lifting straps for pulling movements.', icon:'🎗️'},
   {id:'resistance-bands', name:'Resistance Band Set', category:'Equipment', price:16.99, tag:'New', blurb:'Set of 5 bands, light to heavy resistance.', icon:'🔗'},
   {id:'lifting-belt', name:'Lifting Belt', category:'Equipment', price:39.99, tag:'', blurb:'10mm leather belt for squats and deadlifts.', icon:'🥋'},
-  {id:'tee', name:'Fit Predictor Training Tee', category:'Apparel', price:24.99, tag:'Bestseller', blurb:'Lightweight, breathable, true to size.', icon:'👕'},
-  {id:'hoodie', name:'Fit Predictor Oversized Hoodie', category:'Apparel', price:44.99, tag:'New', blurb:'Heavyweight cotton, oversized fit.', icon:'🧥'},
-  {id:'leggings', name:'Fit Predictor Leggings', category:'Apparel', price:32.99, tag:'Bestseller', blurb:'Squat-proof, high-waisted, four-way stretch.', icon:'🩳'},
-  {id:'gym-bag', name:'Fit Predictor Gym Bag', category:'Apparel', price:29.99, tag:'', blurb:'Shoe compartment, wet gear pocket, adjustable strap.', icon:'🎒'}
+  {id:'tee', name:'Lyne Front Training Tee', category:'Apparel', price:24.99, tag:'Bestseller', blurb:'Lightweight, breathable, true to size.', icon:'👕'},
+  {id:'hoodie', name:'Lyne Front Oversized Hoodie', category:'Apparel', price:44.99, tag:'New', blurb:'Heavyweight cotton, oversized fit.', icon:'🧥'},
+  {id:'leggings', name:'Lyne Front Leggings', category:'Apparel', price:32.99, tag:'Bestseller', blurb:'Squat-proof, high-waisted, four-way stretch.', icon:'🩳'},
+  {id:'gym-bag', name:'Lyne Front Gym Bag', category:'Apparel', price:29.99, tag:'', blurb:'Shoe compartment, wet gear pocket, adjustable strap.', icon:'🎒'}
 ];
 const SHOP_CATEGORIES = ['All','Supplements','Equipment','Apparel'];
 
@@ -1248,9 +1310,9 @@ window.addEventListener('hashchange', router);
    PUBLIC PAGES
 ===================================================== */
 const PROMO_MESSAGES = [
-  "BUILD YOUR STRONGEST SELF — join now",
-  "Free to join — no card needed to start training",
-  "209 million lifter sets, one plan built for you"
+  "Lyne Front welcomes you to 2027",
+  "Free to join — no card needed to start",
+  "Use VOS to make your idea a business today!"
 ];
 let promoIndex = 0;
 let promoTimer = null;
@@ -1297,14 +1359,6 @@ window.addEventListener('scroll', handleTopBarScroll, {passive:true});
 function applyPublicNavState(route){
   document.querySelectorAll('#public-nav-links a').forEach(a=>a.classList.toggle('active', a.dataset.route===route));
   const session = getSession();
-  const startBtn = document.getElementById('nav-start');
-  if(session){
-    startBtn.textContent = 'Go to dashboard';
-    startBtn.href = '#/dashboard';
-  } else {
-    startBtn.textContent = 'Start training';
-    startBtn.href = '#/auth';
-  }
   updateNavCartBadge();
 }
 
@@ -1325,6 +1379,166 @@ function updateNavCartBadge(){
   const count = getSession() ? cartCount() : 0;
   if(count > 0){ badge.textContent = count; badge.style.display = 'flex'; }
   else { badge.style.display = 'none'; }
+}
+
+
+const LF_ESSAY_HTML = `<p>From an economic perspective, employment is a means through which individuals seek to obtain the financial liquidity required to curate, maintain and enjoy the lifestyle they desire. There is absolutely nothing wrong with this. In fact, it is one of the fundamental purposes of economic participation.</p>
+<p>However, when the demands of work and the requirements of an individual's lifestyle become incompatible, a conflict emerges. Over time, this conflict can create sustained psychological and physiological pressure, manifesting in burnout, anxiety, exhaustion and compromised recovery.</p>
+<p>These are not simply inconveniences associated with a demanding working life. They can be indicators of a wider imbalance between the demands being placed on an individual and their capacity to recover from those demands.</p>
+<p>One of the body's central mechanisms for responding to stress is the hypothalamic-pituitary-adrenal (HPA) axis, which regulates the release of cortisol and other stress hormones. These hormones are essential to normal human functioning, helping regulate energy, metabolism, alertness and the body's response to challenges.</p>
+<p>However, when stress becomes prolonged and recovery is consistently insufficient, the body's stress-response systems can become dysregulated. This can affect multiple physiological processes and contribute to a range of adverse health outcomes.</p>
+<h4>The potential health consequences of prolonged stress</h4>
+<h5>1. Cardiovascular health</h5>
+<ul>
+<li>Increased blood pressure.</li>
+<li>Increased cardiovascular strain.</li>
+<li>Greater risk of coronary heart disease.</li>
+<li>Increased risk of heart attack and stroke.</li>
+</ul>
+<h5>2. Metabolic health</h5>
+<ul>
+<li>Insulin resistance.</li>
+<li>Increased risk of type 2 diabetes.</li>
+<li>Weight gain and changes in fat distribution.</li>
+<li>Disruption to blood glucose regulation.</li>
+<li>Increased risk of metabolic syndrome.</li>
+</ul>
+<h5>3. Mental and psychological health</h5>
+<ul>
+<li>Anxiety disorders.</li>
+<li>Depression.</li>
+<li>Emotional exhaustion and burnout.</li>
+<li>Irritability and emotional dysregulation.</li>
+<li>Reduced psychological resilience.</li>
+<li>Increased vulnerability to stress-related difficulties.</li>
+</ul>
+<h5>4. Cognitive function</h5>
+<ul>
+<li>Impaired concentration.</li>
+<li>Reduced memory performance.</li>
+<li>Difficulty making decisions.</li>
+<li>Reduced executive functioning.</li>
+<li>Mental fatigue and diminished productivity.</li>
+</ul>
+<h5>5. Sleep and recovery</h5>
+<ul>
+<li>Difficulty falling or staying asleep.</li>
+<li>Disrupted sleep patterns.</li>
+<li>Reduced restorative sleep.</li>
+<li>Persistent fatigue.</li>
+<li>Inadequate physical and psychological recovery.</li>
+</ul>
+<h5>6. Immune function</h5>
+<ul>
+<li>Altered immune-system regulation.</li>
+<li>Increased susceptibility to certain infections.</li>
+<li>Delayed wound healing.</li>
+<li>Changes in inflammatory responses.</li>
+</ul>
+<h5>7. Digestive health</h5>
+<ul>
+<li>Increased gastrointestinal discomfort.</li>
+<li>Changes in digestive function.</li>
+<li>Exacerbation of irritable bowel symptoms.</li>
+<li>Changes in appetite and eating patterns.</li>
+<li>Increased susceptibility to stress-related digestive disturbances.</li>
+</ul>
+<h5>8. Musculoskeletal health</h5>
+<ul>
+<li>Persistent muscular tension.</li>
+<li>Tension headaches.</li>
+<li>Increased susceptibility to stress-related pain.</li>
+<li>Reduced capacity for recovery from physical strain.</li>
+</ul>
+<h5>9. Reproductive and hormonal health</h5>
+<ul>
+<li>Disruption to reproductive hormone regulation.</li>
+<li>Menstrual irregularities.</li>
+<li>Reduced libido.</li>
+<li>Potential impairment of reproductive function.</li>
+</ul>
+<p>These outcomes are associated with chronic stress and its wider physiological effects. They are not inevitable consequences of employment, nor can they all be attributed to cortisol alone.</p>
+<h4>The economic consequence</h4>
+<p>The implications extend beyond the individual.</p>
+<p>When people operate under sustained pressure without adequate opportunities for recovery, the consequences can extend into the workplace and wider economy.</p>
+<p>This can contribute to:</p>
+<ul>
+<li>Increased employee absence.</li>
+<li>Reduced productivity and concentration.</li>
+<li>Higher employee turnover.</li>
+<li>Loss of experienced personnel.</li>
+<li>Increased recruitment and replacement costs.</li>
+<li>Reduced engagement and motivation.</li>
+<li>Greater organisational disruption.</li>
+<li>Increased demand on healthcare and support services.</li>
+</ul>
+<p>Consequently, the relationship between employment and wellbeing should not be viewed exclusively through the lens of employee satisfaction. It is also an economic and organisational consideration.</p>
+<h4>The LYNE FRONT approach</h4>
+<p>Lyne Front recognises that an individual's ability to participate in the economy should not be dependent on their ability to accommodate a rigid and unchanging employment structure.</p>
+<p>People have different ambitions, responsibilities, capabilities and personal circumstances. These circumstances also change throughout life.</p>
+<p>A working arrangement that is suitable for someone today may no longer be appropriate in six months or five years.</p>
+<p>Rather than expecting individuals to continually adapt their lives around conventional employment structures, Lyne Front seeks to develop commercial opportunities and venture structures that can adapt alongside them.</p>
+<p>Through its Venture Optimisation Structure (VOS), Lyne Front aims to identify an individual's capabilities and aspirations, develop commercially viable propositions, establish the infrastructure required to generate demand and manage opportunities in accordance with their agreed availability and objectives.</p>
+<p>This creates the possibility of a more adaptable relationship between earning capacity, professional development and personal wellbeing.</p>
+<p>An individual may wish to increase their earning potential during one period of life, reduce their commitments during another, pursue a different professional direction or restructure their working arrangements entirely.</p>
+<p>The system is designed to evolve accordingly.</p>
+<h4>A different economic proposition</h4>
+<p>The objective is not to eliminate work, remove responsibility or suggest that professional achievement should come without commitment.</p>
+<p>It is to reconsider how work is structured, how commercial opportunities are distributed and how individuals can participate in economic activity without unnecessarily compromising other aspects of their lives.</p>
+<p>Financial prosperity and personal wellbeing should not be treated as mutually exclusive outcomes.</p>
+<p>Lyne Front seeks to make them more compatible.</p>
+<p>Because the value of earning an income should not be measured exclusively by what an individual can afford, but also by the life they have the time, capacity and freedom to enjoy.</p>
+<p class="lf-sign">LYNE FRONT.</p>
+<p class="lf-sign">WE SEE YOU.</p>`;
+/* ---------- ENQUIRY ---------- */
+const LF_EMAIL = 'lynefront@gmail.com';
+const LF_PHONE = '';
+const ENQ_TOPICS = ['General','Services','VOS','Genesis Engine','Flexible Employment','Business Launcher'];
+function enquiryFormHtml(id, topic){
+  const opts = ENQ_TOPICS.map(t=>`<option${t===topic?' selected':''}>${t}</option>`).join('');
+  return `
+    <form onsubmit="return submitEnquiry(event, '${id}')" novalidate>
+      <div class="field"><label for="${id}-name">Name</label><input id="${id}-name" type="text" placeholder="Your name" autocomplete="name"></div>
+      <div class="field"><label for="${id}-email">Email</label><input id="${id}-email" type="email" placeholder="you@example.com" autocomplete="email"></div>
+      <div class="field"><label for="${id}-phone">Phone (optional)</label><input id="${id}-phone" type="tel" placeholder="Your phone number" autocomplete="tel"></div>
+      <div class="field"><label for="${id}-topic">What is your enquiry about?</label><select id="${id}-topic">${opts}</select></div>
+      <div class="field"><label for="${id}-msg">Your message</label><textarea id="${id}-msg" placeholder="Tell us about your idea and the life you want to live"></textarea></div>
+      <div class="modal-error" id="${id}-err"></div>
+      <button type="submit" class="btn btn-green btn-block">Send enquiry \u2192</button>
+      <div class="enq-status" id="${id}-status"></div>
+    </form>`;
+}
+function submitEnquiry(ev, id){
+  ev.preventDefault();
+  const v = k => (document.getElementById(id+'-'+k)||{}).value || '';
+  const name = v('name').trim(), email = v('email').trim(), phone = v('phone').trim(), topic = v('topic'), msg = v('msg').trim();
+  const err = document.getElementById(id+'-err'), status = document.getElementById(id+'-status');
+  err.style.display = 'none'; status.style.display = 'none';
+  if(!name || !email || !msg){ err.textContent = 'Please add your name, email and a message.'; err.style.display = 'block'; return false; }
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ err.textContent = 'That email address does not look right.'; err.style.display = 'block'; return false; }
+  const subject = 'Lyne Front enquiry: ' + topic + ' \u2014 ' + name;
+  const body = 'Name: ' + name + '\nEmail: ' + email + (phone ? '\nPhone: ' + phone : '') + '\nTopic: ' + topic + '\n\n' + msg;
+  status.innerHTML = 'Thank you. Your email app should now open with your enquiry ready to send. If nothing opens, email us directly at <strong>' + LF_EMAIL + '</strong>.';
+  status.style.display = 'block';
+  window.location.href = 'mailto:' + LF_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  return false;
+}
+function openEnquiry(topic){
+  closeEnquiry();
+  const b = document.createElement('div');
+  b.className = 'modal-backdrop open';
+  b.id = 'enquiry-backdrop';
+  b.innerHTML = `<div class="modal enq-modal"><button class="modal-close" onclick="closeEnquiry()">&times;</button><h3>Enquire now</h3><p class="modal-sub">Tell us what you need and we will come back to you.</p>${enquiryFormHtml('enqm', topic||'General')}</div>`;
+  b.addEventListener('click', e => { if(e.target === b) closeEnquiry(); });
+  document.body.appendChild(b);
+}
+function closeEnquiry(){ const b = document.getElementById('enquiry-backdrop'); if(b) b.remove(); }
+function goEnquire(e){
+  if(e) e.preventDefault();
+  closeEnquiry();
+  const go = () => { const el = document.getElementById('enquire'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); };
+  if((location.hash||'#/home').replace('#/','') !== 'home'){ location.hash = '#/home'; setTimeout(go, 400); } else go();
+  return false;
 }
 
 /* ---------- LOGIN-REQUIRED PROMPT (for bag icon when logged out) ---------- */
@@ -1522,43 +1736,42 @@ function renderPublicPage(route){
         <video class="gs-hero-video" autoplay muted loop playsinline preload="auto" poster="images/hero-poster.jpg"><source src="images/hero.mp4" type="video/mp4"></video>
         <div class="overlay"></div>
         <div class="hero-content">
-          <div class="eyebrow" style="background:rgba(255,255,255,0.15); border-color:rgba(255,255,255,0.3); color:#fff;"><span class="dot"></span>Built on 209 million analysed lifter sets</div>
-          <h1 class="display">Train smart.<br>Get stronger.<br>Move better.</h1>
-          <p>Fit Predictor builds your week, tells you what to lift, and adjusts as you go — no guesswork, no spreadsheets.</p>
+          <div class="eyebrow" style="background:rgba(255,255,255,0.15); border-color:rgba(255,255,255,0.3); color:#fff;"><span class="dot"></span>LYNE FRONT</div>
+          <h1 class="display">We see you.</h1>
+          <p>Turning ideas into an operating business and lifestyle maintaining options for individuals, corporations and communities.</p>
           <div class="hero-ctas">
-            <a href="#/auth" class="btn btn-white">Start training</a>
-            <a href="#/science" class="btn btn-outline-white">See the science</a>
+            <a href="#enquire" class="btn btn-white" onclick="return goEnquire(event)">Start Now</a>
           </div>
         </div>
       </section>
 
       <section class="split-panel-row">
         <div class="split-panel placeholder-slot" style="background:#0d0d0d;" data-placeholder="YOUR PHOTO HERE
-1200×800, training shot">
+1200\u00d7800, services shot">
           <div class="content">
-            <h3 class="display">Training Programs</h3>
-            <a href="#/auth" class="btn btn-white">Explore training</a>
+            <h3 class="display">Services</h3>
+            <a href="#/home" class="btn btn-white" onclick="openEnquiry('Services'); return false;">Enquire</a>
           </div>
         </div>
         <div class="split-panel placeholder-slot" style="background:#2b2b2b;" data-placeholder="YOUR PHOTO HERE
-1200×800, nutrition/recovery shot">
+1200\u00d7800, VOS shot">
           <div class="content">
-            <h3 class="display">Nutrition &amp; Recovery</h3>
-            <a href="#/auth" class="btn btn-white">See how it works</a>
+            <h3 class="display">VOS</h3>
+            <a href="#/home" class="btn btn-white" onclick="openEnquiry('VOS'); return false;">Enquire</a>
           </div>
         </div>
       </section>
 
       <section class="section" style="padding:64px 0 0;">
         <div style="padding-left:32px;">
-          <div class="pr-section-head"><h2 class="display" style="font-size:22px;">Train every part of you</h2></div>
+          <div class="pr-section-head"><h2 class="display" style="font-size:22px;">What we do</h2></div>
         </div>
         <div class="product-grid full-bleed">
             ${[
-              {icon:'💪', title:'Strength', body:'Progressive plans that adjust every session, not every 12 weeks.'},
-              {icon:'🥗', title:'Nutrition', body:'A calorie target built from your own numbers, not a guess.'},
-              {icon:'🩹', title:'Recovery', body:'Sleep, readiness and deload weeks, built into your week.'},
-              {icon:'📈', title:'Progress', body:"Every session logged, so you can see how far you've come."}
+              {title:'Unique Campaign Creation', body:'Targeted campaigns. Pushing the limits. Evaluating the best return.'},
+              {title:'Business Maintaining Marketing', body:'Real world marketing that keeps your business moving, and shows you the process.'},
+              {title:'Ambition To Reality', body:'Turning ideas into an operating business.'},
+              {title:'Artist Elevation & Brand Consulting', body:'Brand identity from logo to marketing.'}
             ].map((c,i) => `
               <div class="caption-card">
                 ${tilePlaceholder(i, c.title, 'images/tile-0'+(i+4)+'.mp4')}
@@ -1567,168 +1780,206 @@ function renderPublicPage(route){
               </div>
             `).join('')}
         </div>
+        <div class="lf-wrap" style="padding-top:26px;">
+          <div class="lf-chips">
+            <span class="lf-chip">Quality Control and Safety Checks</span>
+            <span class="lf-chip">Tour Management</span>
+            <span class="lf-chip">Transport and Distribution</span>
+          </div>
+        </div>
       </section>
 
       <section class="gs-cta-gradient gs-cta-photo" style="margin-top:64px;">
-        <h2 class="display">New to training?</h2>
-        <p>Get started with a plan built around your goals.</p>
-        <a href="#/auth" class="underline-link">START YOUR JOURNEY →</a>
+        <h2 class="display">Ambition To Reality.</h2>
+        <p>Brief us on your business, what you like and what life you want to live.</p>
+        <a href="#enquire" class="underline-link" onclick="return goEnquire(event)">START NOW \u2192</a>
       </section>
 
       <section class="split-panel-row">
         <div class="split-panel panel-photo" style="background-image:url('images/panel-membership.jpg');">
           <div class="content">
-            <h3 class="display">Membership</h3>
-            <a href="#/membership" class="btn btn-white">See what's included</a>
+            <h3 class="display">Flexible Employment</h3>
+            <a href="#/home" class="btn btn-white" onclick="openEnquiry('Flexible Employment'); return false;">Enquire</a>
           </div>
         </div>
         <div class="split-panel panel-photo" style="background-image:url('images/panel-train.jpg');">
           <div class="content">
-            <h3 class="display">Train With Us</h3>
-            <a href="#/auth" class="btn btn-white">Join free</a>
+            <h3 class="display">Business Launcher</h3>
+            <a href="#/home" class="btn btn-white" onclick="openEnquiry('Business Launcher'); return false;">Enquire now</a>
           </div>
+        </div>
+      </section>
+
+      <section class="lf-section" id="vos">
+        <div class="lf-wrap">
+          <span class="lf-tag">VOS \u00b7 Venture Optimisation Structure</span>
+          <h2 class="display">Gordon\u2019s Grant.<br>Reversed The Norm.</h2>
+          <div class="lf-quote">Fait accompli. It\u2019s done. It\u2019s a reality.</div>
+          <p><strong>Latin:</strong> Fait accompli<br><strong>Meaning:</strong> An accomplished fact; something that has already been done, completed or settled, leaving little or no room for reversal.<br><strong>In essence:</strong> It\u2019s done. It\u2019s a reality.</p>
+          <p class="lf-lead">Lyne Front\u2019s VOS intelligence accurately forecasts projection margins with a 97% accuracy and adjust throughout, actively navigating the economic landscape and translate it to the real-world impact and experience.</p>
+          <p>End to end business launcher for entrepreneurs to corporate companies with its revolutionary VOS Venture Optimisation Structure which is present in every business and seamlessly fits into all existing startup and corporate business enterprise.</p>
+          <p>It accurately present finalised options for members to select from and updates them overtime with the revenue generation, profit security and business viability.</p>
+          <p>Merging macro, micro and Keynesian economics with Gordon\u2019s Grant philosophy, refined by Lyne Front\u2019s VOS Genesis layers allows for the capability to economically forecast ideal earning brackets and strategies entry to desired level within the desired timeframe.</p>
+          <h3 class="display">Why?</h3>
+          <p>Business-wise: over optimisation, AI and logistical promise turns to business reality where personalisation has never felt truer to self where customers are openly happy with their service and the optimal service actively leads to the betterment of customer quality of life as well as the investment via knowledge and resource acquirement whenever it is applicable.</p>
+          <p><a href="#/home" class="btn btn-green" onclick="openEnquiry('VOS'); return false;">Enquire about VOS \u2192</a></p>
         </div>
       </section>
 
       <section class="section" style="background:#f4f1ea; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding-bottom:0;">
         <div style="padding-left:32px;">
-          <div class="pr-section-head"><h2 class="display" style="font-size:20px;">Popular right now</h2></div>
-          <div class="pill-tabs" id="home-pill-1">
-            <button class="pill-tab active" onclick="setHomePillTab(this,'beginners')">Beginners</button>
-            <button class="pill-tab" onclick="setHomePillTab(this,'experienced')">Experienced</button>
-          </div>
+          <div class="pr-section-head"><h2 class="display" style="font-size:20px;">Campaigns</h2></div>
         </div>
-        <div class="product-grid full-bleed" id="home-pill-1-content"></div>
-      </section>
-
-      <section class="cta-band">
-        <div class="wrap"><h2 class="display">Ready to train<br>on your own data?</h2><a href="#/auth" class="btn btn-green">Start training →</a></div>
-      </section>
-    `;
-    renderHomePillContent('beginners');
-  }
-
-  if(route === 'science'){
-    el.innerHTML = `
-      <div class="wrap page-head">
-        <span class="section-tag">Backed by science</span>
-        <h1>1.3 quadrillion possible programs.</h1>
-        <p>Fit Predictor analyses hundreds of data points from your training inputs, lifestyle, and recovery metrics to produce a single program from a possible 1.3 quadrillion options.</p>
-      </div>
-      <section class="section">
-        <div class="wrap">
-          <div class="sci-grid">
-            <div class="sci-big"><div class="num mono">1,300,000,000,000,000</div><div class="cap">1.3 quadrillion different possible programs. 15 zeros.</div></div>
-            <div class="sci-cell"><span class="mono">41,000,000 years</span><p>is how long 1.3 quadrillion seconds is — longer than the whole of human history.</p></div>
-            <div class="sci-cell"><span class="mono">162,500 programs</span><p>for every one of the 8 billion people on Earth. That's massive personal access.</p></div>
-            <div class="sci-cell"><span class="mono">4,333 trips</span><p>to the sun and back — the number of 1.3 quadrillion metre round-trips that would make.</p></div>
-          </div>
-        </div>
-      </section>
-      <section class="section" style="background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-        <div class="wrap">
-          <div class="section-head" style="border-color:var(--line);">
-            <div><span class="section-tag">Leading the competitive edge</span><h2>Tapered programs, built for your standard.</h2></div>
-            <p>Designed to elevate training from your starting position to the standard your goal actually requires, within your desired timeframe.</p>
-          </div>
-          <div class="sport-tags">
-            <span class="sport-tag">Powerlifting</span><span class="sport-tag">Bodybuilding</span><span class="sport-tag">Strength</span>
-            <span class="sport-tag">Bodily Recomposition</span><span class="sport-tag">Commercial Training</span><span class="sport-tag">Class Training</span>
-            <span class="sport-tag">HYROX</span><span class="sport-tag">Running</span>
-          </div>
-        </div>
-      </section>
-      <section class="section">
-        <div class="wrap">
-          <div class="differentiator" style="margin-top:0;">
-            <div>
-              <h3>Wearables show what's happening. Fit Predictor decides what to do next.</h3>
-              <p>Most platforms report metrics or generate scores. Fit Predictor converts that insight directly into training decisions — not another dashboard to interpret yourself.</p>
+        <div class="product-grid full-bleed" id="lf-campaigns">
+          ${[
+            {title:'Pushing the limits.', body:'Unique campaign creation.', img:{src:'images/tile-brim.jpg'}},
+            {title:'Evaluating the best return.', body:'Targeted campaigns, built around results.', img:{src:'images/tile-kivo.jpg'}},
+            {title:'Showing you the process.', body:'Real world, start to finish.', img:{src:'images/tile-rayban-mamo.jpg'}},
+            {title:'Quality control and safety checks.', body:'Works hard on the main parts and checks its own work.', img:{src:'images/tile-rayban-black.jpg', fit:'contain'}}
+          ].map((c,i) => `
+            <div class="caption-card">
+              ${tilePlaceholder(i, c.title, null, c.img)}
+              <h4>${c.title}</h4>
+              <p>${c.body}</p>
             </div>
-            <ul class="diff-list">
-              <li><span class="mark">✓</span>Session-by-session intensity adjustments</li>
-              <li><span class="mark">✓</span>Volume and recovery modulation</li>
-              <li><span class="mark">✓</span>Progression timing</li>
-              <li><span class="mark">✓</span>Fatigue and overtraining risk prevention</li>
-            </ul>
-          </div>
-          <div style="margin-top:24px;"><a href="#/wearables" class="btn btn-ghost">See the wearables data in full →</a></div>
+          `).join('')}
         </div>
       </section>
-      <section class="cta-band"><div class="wrap"><h2 class="display">Ready to train<br>on your own data?</h2><a href="#/auth" class="btn btn-green">Start training →</a></div></section>
-    `;
-  }
 
-  if(route === 'wearables'){
-    el.innerHTML = `
-      <div class="wrap page-head">
-        <span class="section-tag">Going beyond wearables</span>
-        <h1>Wearable data becomes a training decision.</h1>
-        <p>Hover a card to see how each signal changes your next session. On touch devices, tap to flip.</p>
-      </div>
-      <section class="section">
-        <div class="wrap">
-          <div class="wear-grid">${wearGridHtml()}</div>
-          <div class="differentiator">
+      <section class="lf-section dark" id="employment">
+        <div class="lf-wrap">
+          <span class="lf-tag">Advertised by LYNE FRONT</span>
+          <h2 class="display">Flexible Employment Opportunity</h2>
+          <p class="lf-lead">Guaranteed Base Income | Additional Earning Potential up to \u00a360,000 per annum</p>
+          <h3 class="display">A different approach to employment. Work that adapts to life.</h3>
+          <p>Lyne Front is developing an employment model designed to provide individuals with a more adaptable approach to working, earning and maintaining financial independence.</p>
+          <p>We recognise that people\u2019s availability, commitments and circumstances change throughout their lives. Traditional employment structures do not always accommodate these changes.</p>
+          <p>Our approach is designed to offer a dependable income foundation alongside opportunities to increase annual earnings through additional work and availability.</p>
+          <div class="lf-stats">
+            <div class="lf-stat"><div class="n">\u00a312,970</div><div class="l">Base annual revenue / guaranteed pay</div><p>Subject to the agreed employment or engagement terms.</p></div>
+            <div class="lf-stat"><div class="n">\u00a360,000</div><div class="l">Potential annual earnings at target</div><p>Dependent on work availability, attendance and the applicable earning structure.</p></div>
+            <div class="lf-stat"><div class="n">\u00a347,030</div><div class="l">Potential additional earnings</div><p>Difference between the base and target.</p></div>
+          </div>
+          <h3 class="display">Earnings structure</h3>
+          <ul class="lf-list">
+            <li>Guaranteed annual base income: \u00a312,970 (subject to the contracted hours and terms of employment).</li>
+            <li>Potential annual earnings: Up to \u00a360,000, depending on additional work availability, shifts accepted and hours completed.</li>
+            <li>Additional earning opportunities are offered in accordance with operational requirements and the agreed pay structure.</li>
+          </ul>
+          <p><span class="lf-notice">The potential earnings figure is not guaranteed.</span></p>
+          <div class="lf-cols">
             <div>
-              <h3>Wearables show what's happening. Fit Predictor decides what to do next.</h3>
-              <p>Most platforms report metrics or generate scores. Fit Predictor converts wearable insight straight into training decisions — not another dashboard to interpret yourself.</p>
+              <h3 class="display">A flexible approach to working</h3>
+              <p>This opportunity is designed to accommodate different working patterns and changing personal circumstances.</p>
+              <p>We aim to provide an employment structure that recognises that people may have different levels of availability during different periods of their lives.</p>
+              <p>Whether you are looking to establish a dependable income, increase your earning potential or find a working arrangement that better accommodates your circumstances, this model is designed to offer greater flexibility.</p>
             </div>
-            <ul class="diff-list">
-              <li><span class="mark">✓</span>Session-by-session intensity adjustments</li>
-              <li><span class="mark">✓</span>Volume and recovery modulation</li>
-              <li><span class="mark">✓</span>Progression timing</li>
-              <li><span class="mark">✓</span>Fatigue and overtraining risk prevention</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-      <section class="section" style="background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-        <div class="wrap"><div class="slim" style="border:none; padding:0;">
-          <div><span class="mono">Net zero carbon</span><p>Fit Predictor operates carbon net-zero today, not as a future goal. Measure first, account fully, optimise continuously — sustainability as a baseline standard, not a marketing promise.</p></div>
-        </div></div>
-      </section>
-      <section class="cta-band"><div class="wrap"><h2 class="display">Ready to train<br>on your own data?</h2><a href="#/auth" class="btn btn-green">Start training →</a></div></section>
-    `;
-  }
-
-  if(route === 'membership'){
-    el.innerHTML = `
-      <div class="wrap page-head">
-        <span class="section-tag">Membership</span>
-        <h1>One tier. The full engine.</h1>
-        <p>Every tier runs on the same core engine — continuously learning across training, recovery, nutrition, and lifestyle inputs.</p>
-      </div>
-      <section class="section">
-        <div class="wrap">
-          <div class="member-card">
             <div>
-              <h3>Fit Predictor Membership</h3>
-              <ul class="member-list">
-                <li>Full predictive training engine, adapted session-to-session</li>
-                <li>Wearable-informed recovery and load adjustments</li>
-                <li>Exercise-specific calculators, starting with Bench Press</li>
-                <li>Every training goal supported, switch anytime</li>
+              <h3 class="display">Who might this suit?</h3>
+              <ul class="lf-list">
+                <li>Individuals seeking flexible employment.</li>
+                <li>Parents and people with caring responsibilities.</li>
+                <li>People returning to employment.</li>
+                <li>Individuals balancing multiple commitments.</li>
+                <li>People seeking additional earning opportunities.</li>
+                <li>Those looking for a more adaptable alternative to conventional working arrangements.</li>
               </ul>
-              <p class="member-note">Billing isn't switched on yet — this is a free testing period. Sign up to try the platform now.</p>
+              <h3 class="display">Our objective</h3>
+              <p>To create an employment model that supports financial participation, greater flexibility and opportunities for progression without requiring everyone to follow the same traditional working pattern.</p>
             </div>
-            <div style="text-align:right;">
-              <div class="price">£5<span> /month</span></div>
-              <a href="#/auth" class="btn btn-green btn-block" style="margin-top:16px;">Start free →</a>
+          </div>
+          <p style="margin-top:18px;"><a href="#/home" class="btn btn-white" onclick="openEnquiry('Flexible Employment'); return false;">Enquire about flexible employment \u2192</a></p>
+        </div>
+      </section>
+
+      <section class="lf-section" id="view">
+        <div class="lf-wrap">
+          <span class="lf-tag">Lyne Front\u2019s view of work and jobs</span>
+          <div class="lf-quote">\u201cThe economy should work for people, not require people to sacrifice their wellbeing to sustain the economy.\u201d</div>
+          <p class="lf-sign">LYNE FRONT</p>
+          <p class="lf-sign">WE SEE YOU.</p>
+          <h3 class="display">Redefining Employment and Unemployment</h3>
+          <p>Lyne Front believe in passive income generation and does this strategically to deliver the impact on a member-to-member basis tunning the stabilised income generation a passive income alongside other occupations or as a sole source of income actively managed by Lyne Front.</p>
+          <p>You work with us to form the most ideal lifestyle setup for you.</p>
+          <details class="lf-details">
+            <summary>Read: The Economics of Wellbeing \u2014 Re-engineering the Relationship Between Work, Income and Life</summary>
+            <div class="lf-body">
+              ${LF_ESSAY_HTML}
             </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="lf-section alt" id="how">
+        <div class="lf-wrap">
+          <span class="lf-tag">How it works</span>
+          <h2 class="display">Welcome to the new era of business.</h2>
+          <p class="lf-lead">Lyne Front creates, expands and enhance newly created or existing streams of income and strategically navigates ventures along their desired flightpath based of the life proposition so is able to route any industry.</p>
+          <p>It\u2019s very good and very efficient. Welcome to the new era of business.</p>
+          <ol class="lf-steps">
+            <li>Brief or describe your business (what you like and what life you want to live).</li>
+            <li>We look at what products are in the market and where those products fall short.</li>
+            <li>Brand identity from logo to marketing.</li>
+            <li>We work hard on the main parts and check our own work.</li>
+            <li>Customer support.</li>
+          </ol>
+          <p style="margin-top:20px;">Lyne Front is literally your business support and lifestyle creation team.</p>
+          <h3 class="display">Where Lyne Front applies</h3>
+          <div class="lf-chips">
+            <span class="lf-chip">Scaling Direct Business Reviews</span>
+            <span class="lf-chip">Legacy Corporate Infrastructure Issue</span>
+            <span class="lf-chip">VC Investment Opportunity</span>
+            <span class="lf-chip">Structural Lack of Liquidity</span>
+            <span class="lf-chip">Cost of Living Crisis</span>
+            <span class="lf-chip">Economic GDP Positive</span>
+          </div>
+          <div class="lf-cards">
+            <div class="lf-card"><h4>Youth Program</h4><p>Gen Z Objective \u00b7 Black Swan Safety Net \u00b7 Opening Opportunity \u00b7 Future Stars.</p></div>
+            <div class="lf-card"><h4>Environmental Impact Pledge</h4><p>ESG \u00b7 Net Zero \u00b7 Tree Replanting.</p></div>
+            <div class="lf-card"><h4>AI Forecast Overview</h4><p>January 2027 \u2013 April 2027.</p></div>
+          </div>
+          <div class="lf-cards" style="grid-template-columns:1fr;">
+            <div class="lf-card"><h4>Conflict Defusal</h4><p>Special effort with Vescair as commission product ready for commercial usage and stand in for delivery of emergency medical, education, sanitary and environmental equipment from redistribution, safety net and start-up venture BETSONOU.</p></div>
           </div>
         </div>
       </section>
-      <section class="section" style="background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-        <div class="wrap">
-          <div class="section-head" style="border-color:var(--line);">
-            <div><span class="section-tag">Train with confidence</span><h2>Every goal, tracked and adjusted.</h2></div>
-            <p>Pick what you're training for once you're signed in — your program leans toward it from the next session.</p>
+
+      <section class="lf-section" id="ecosystem">
+        <div class="lf-wrap">
+          <span class="lf-tag">The Lyne Front ecosystem</span>
+          <div class="lf-chips">
+            <span class="lf-chip">Betsonou</span>
+            <span class="lf-chip">GURL / BOY</span>
+            <span class="lf-chip">FitSoPro</span>
+            <span class="lf-chip">GetUpRestLater</span>
+            <span class="lf-chip">VOS Sector 7: Test, research, development and application centre</span>
+            <span class="lf-chip">Vescair</span>
+            <span class="lf-chip">JORE RARE</span>
+            <span class="lf-chip">STEW Network</span>
+            <span class="lf-chip">Satire Reality</span>
+            <span class="lf-chip">University of Role</span>
+            <span class="lf-chip">@porchpreacher / DUM MASS RADIO</span>
           </div>
-          <div class="goal-grid">${goalGridHtml()}</div>
         </div>
       </section>
-      <section class="cta-band"><div class="wrap"><h2 class="display">Ready to train<br>on your own data?</h2><a href="#/auth" class="btn btn-green">Start training →</a></div></section>
+
+      <section class="lf-section alt" id="enquire">
+        <div class="lf-wrap lf-enq-grid">
+          <div>
+            <span class="lf-tag">Enquire now</span>
+            <h2 class="display">Start Now.</h2>
+            <p class="lf-lead">Tell us about your idea and the life you want to live. We will come back to you.</p>
+            <div class="lf-contact">
+              <div><small>Email</small><a href="mailto:${LF_EMAIL}">${LF_EMAIL}</a></div>
+              ${LF_PHONE ? `<div><small>Phone</small><a href="tel:${LF_PHONE.replace(/\s+/g,'')}">${LF_PHONE}</a></div>` : ''}
+            </div>
+            <p style="margin-top:26px;" class="lf-sign">LYNE FRONT. WE SEE YOU.</p>
+          </div>
+          <div class="lf-card" style="padding:28px;">
+            ${enquiryFormHtml('enq', 'General')}
+          </div>
+        </div>
+      </section>
     `;
   }
 
@@ -1755,7 +2006,7 @@ function renderPublicPage(route){
           </div>
           <div id="pane-login" style="display:none;">
             <h3 style="margin:0 0 4px; font-size:20px;">Welcome back</h3>
-            <p style="font-size:13px; color:var(--ink-soft); margin:0 0 24px;">Log in to your Fit Predictor account.</p>
+            <p style="font-size:13px; color:var(--ink-soft); margin:0 0 24px;">Log in to your Lyne Front account.</p>
             <div class="field"><label>Email</label><input type="email" id="li-email" placeholder="you@example.com"></div>
             <div class="field"><label>Password</label><input type="password" id="li-pass" placeholder="Your password"></div>
             <p class="modal-error" id="li-error"></p>
@@ -1901,7 +2152,7 @@ function renderAppShell(route, user){
   mount.innerHTML = `
     <div class="app-shell">
       <aside class="app-sidebar">
-        <a href="#/dashboard" class="logo"><img src="${LOGO}" alt="Fit Predictor"><span>FIT PREDICTOR</span></a>
+        <a href="#/dashboard" class="logo"><img src="${LOGO}" alt="Lyne Front"><span>LYNE FRONT</span></a>
         <nav class="side-nav">
           <a href="#/dashboard" class="${route==='dashboard'?'active':''}">${SIDE_ICONS.dashboard}Overview</a>
           <a href="#/train" class="${route==='train'?'active':''}">${SIDE_ICONS.train}Train</a>
@@ -1939,7 +2190,7 @@ function renderAppShell(route, user){
 }
 
 const ONBOARDING_STEPS = [
-  {title:"Welcome to Fit Predictor 👋", body:"Never lifted a weight before? Totally fine — this app tells you exactly what to do, one step at a time. Here's a quick 30-second tour."},
+  {title:"Welcome to Lyne Front 👋", body:"Never lifted a weight before? Totally fine — this app tells you exactly what to do, one step at a time. Here's a quick 30-second tour."},
   {title:"Overview", body:"This is your home page. It shows how many days you've trained in a row, and little badges you earn along the way."},
   {title:"Train", body:"This is where you'll spend most of your time. We build your weekly plan for you — you just tap each exercise and write down what you lifted."},
   {title:"Shop", body:"Browse supplements, kit and clothing whenever you're ready."},
@@ -3085,7 +3336,7 @@ function shareExerciseCard(ex){
 
   ctx.fillStyle = '#3fe07a';
   ctx.font = 'bold 34px Arial';
-  ctx.fillText('FIT PREDICTOR', 80, 130);
+  ctx.fillText('LYNE FRONT', 80, 130);
 
   ctx.fillStyle = '#f2f4ef';
   ctx.font = 'bold 56px Arial';
@@ -3093,7 +3344,7 @@ function shareExerciseCard(ex){
 
   ctx.fillStyle = '#9ea89a';
   ctx.font = '28px Arial';
-  ctx.fillText((user && user.name) ? user.name : 'Fit Predictor member', 80, 420);
+  ctx.fillText((user && user.name) ? user.name : 'Lyne Front member', 80, 420);
 
   ctx.fillStyle = '#3fe07a';
   ctx.font = 'bold 140px Arial';
@@ -3219,7 +3470,7 @@ function renderProfile(user){
   document.getElementById('app-main').innerHTML = `
     <div class="app-topline"><div><h1>Profile</h1><p>These details personalise your estimated 1RM, split, calorie target, and training goal.</p></div></div>
     <div class="app-card">
-      <h3>Account</h3><p class="sub">Your login details for Fit Predictor.</p>
+      <h3>Account</h3><p class="sub">Your login details for Lyne Front.</p>
       <div class="field"><label>Name</label><input type="text" id="pf-name" value="${user.name || ''}"></div>
       <div class="field"><label>Email</label><input type="email" value="${user.email}" disabled style="opacity:.6;"></div>
     </div>

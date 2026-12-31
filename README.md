@@ -1,6 +1,7 @@
-# Fit Predictor
+# Lyne Front
 
-Single-file web app (landing page + logged-in training platform). Static site, no build step.
+Single-file static website. WE SEE YOU.
 
-- `index.html` — the whole app (HTML, CSS, JS)
+- `index.html` is the whole site (HTML, CSS, JS)
+- `images/` holds the videos and pictures
 - Hosted on GitHub Pages
