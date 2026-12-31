@@ -364,6 +364,7 @@ footer.site-footer{ padding:56px 0 40px; }
 .gs-video-hero h1{ font-size:clamp(36px,6vw,72px); margin:0 0 14px; color:#fff; }
 .gs-video-hero p{ font-size:16px; max-width:480px; margin:0 0 22px; color:rgba(255,255,255,0.9); line-height:1.55; }
 .gs-hero-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.tile-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .gs-video-badge{ position:absolute; top:20px; right:20px; z-index:2; background:rgba(0,0,0,0.35); color:#fff; font-size:11px; padding:6px 10px; border-radius:999px; }
 .placeholder-slot{ position:relative; }
 .placeholder-slot::after{ content: attr(data-placeholder); position:absolute; inset:12px; z-index:1; display:flex; align-items:center; justify-content:center; text-align:center; padding:16px; border:2px dashed rgba(255,255,255,0.55); border-radius:10px; font-family:'IBM Plex Mono',monospace; font-size:12.5px; line-height:1.6; color:#fff; background:rgba(0,0,0,0.28); pointer-events:none; white-space:pre-line; opacity:0; transition:opacity .25s ease; }
@@ -1430,10 +1431,11 @@ const TILE_PLACEHOLDERS = [
   {cls:'', style:'background:#2b2b2b;'},
   {cls:'', style:'background:linear-gradient(120deg, #4fb68e 0%, #7dc9a3 30%, #cfc182 60%, #e8b96a 100%);'}
 ];
-function tilePlaceholder(i, label){
+function tilePlaceholder(i, label, video){
   const p = TILE_PLACEHOLDERS[i % TILE_PLACEHOLDERS.length];
-  return `<div class="product-image placeholder-slot ${p.cls}" style="${p.style}" data-placeholder="YOUR PHOTO HERE
-${label}"></div>`;
+  const vid = video ? `<video class="tile-video" autoplay muted loop playsinline preload="metadata" src="${video}" onloadeddata="this.parentNode.classList.remove('placeholder-slot')" onerror="this.remove()"></video>` : '';
+  return `<div class="product-image placeholder-slot ${p.cls}" style="${p.style}" data-placeholder="YOUR ${video ? 'VIDEO' : 'PHOTO'} HERE
+${label}">${vid}</div>`;
 }
 
 function renderHomePillContent(tab){
@@ -1544,7 +1546,7 @@ function renderPublicPage(route){
               {icon:'📈', title:'Progress', body:"Every session logged, so you can see how far you've come."}
             ].map((c,i) => `
               <div class="caption-card">
-                ${tilePlaceholder(i, c.title)}
+                ${tilePlaceholder(i, c.title, 'images/tile-0'+(i+4)+'.mp4')}
                 <h4>${c.title}</h4>
                 <p>${c.body}</p>
               </div>
