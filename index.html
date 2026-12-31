@@ -364,6 +364,10 @@ footer.site-footer{ padding:56px 0 40px; }
 .gs-video-hero h1{ font-size:clamp(36px,6vw,72px); margin:0 0 14px; color:#fff; }
 .gs-video-hero p{ font-size:16px; max-width:480px; margin:0 0 22px; color:rgba(255,255,255,0.9); line-height:1.55; }
 .gs-hero-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
+.gs-cta-gradient.gs-cta-photo{ background:linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.18) 42%, rgba(0,0,0,0) 65%), url('images/banner-snow.jpg') center bottom/cover no-repeat; min-height:clamp(520px,56.25vw,880px); display:flex; flex-direction:column; align-items:center; justify-content:flex-start; padding-top:clamp(56px,7vw,110px); }
+.split-panel.panel-photo{ background-size:cover; background-position:center bottom; min-height:clamp(420px,42vw,640px); align-items:flex-end; padding-bottom:30px; }
+.panel-photo::before{ content:''; position:absolute; inset:0; background:linear-gradient(0deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.35) 28%, rgba(0,0,0,0) 50%); }
+#home-pill-1-content .caption-card .product-image{ aspect-ratio:16/9; }
 .tile-video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 .gs-video-badge{ position:absolute; top:20px; right:20px; z-index:2; background:rgba(0,0,0,0.35); color:#fff; font-size:11px; padding:6px 10px; border-radius:999px; }
 .placeholder-slot{ position:relative; }
@@ -1431,19 +1435,30 @@ const TILE_PLACEHOLDERS = [
   {cls:'', style:'background:#2b2b2b;'},
   {cls:'', style:'background:linear-gradient(120deg, #4fb68e 0%, #7dc9a3 30%, #cfc182 60%, #e8b96a 100%);'}
 ];
-function tilePlaceholder(i, label, video){
+function tilePlaceholder(i, label, video, img){
   const p = TILE_PLACEHOLDERS[i % TILE_PLACEHOLDERS.length];
+  if(img){
+    return `<div class="product-image ${p.cls}" style="background:#0b0b0b url('${img.src}') center/${img.fit||'cover'} no-repeat;" role="img" aria-label="${label}"></div>`;
+  }
   const vid = video ? `<video class="tile-video" autoplay muted loop playsinline preload="metadata" src="${video}" onloadeddata="this.parentNode.classList.remove('placeholder-slot')" onerror="this.remove()"></video>` : '';
   return `<div class="product-image placeholder-slot ${p.cls}" style="${p.style}" data-placeholder="YOUR ${video ? 'VIDEO' : 'PHOTO'} HERE
 ${label}">${vid}</div>`;
 }
+const HOME_PILL_IMAGES = {
+  beginners: [
+    {src:'images/tile-brim.jpg'},
+    {src:'images/tile-kivo.jpg'},
+    {src:'images/tile-rayban-mamo.jpg'},
+    {src:'images/tile-rayban-black.jpg', fit:'contain'}
+  ]
+};
 
 function renderHomePillContent(tab){
   const el = document.getElementById('home-pill-1-content');
   if(!el) return;
   el.innerHTML = HOME_PILL_CONTENT[tab].map((c,i) => `
     <div class="caption-card">
-      ${tilePlaceholder(i, c.title)}
+      ${tilePlaceholder(i, c.title, null, (HOME_PILL_IMAGES[tab]||[])[i])}
       <h4>${c.title}</h4>
       <p>${c.body}</p>
     </div>
@@ -1554,22 +1569,20 @@ function renderPublicPage(route){
         </div>
       </section>
 
-      <section class="gs-cta-gradient" style="margin-top:64px; background:var(--gs-gradient);">
+      <section class="gs-cta-gradient gs-cta-photo" style="margin-top:64px;">
         <h2 class="display">New to training?</h2>
         <p>Get started with a plan built around your goals.</p>
         <a href="#/auth" class="underline-link">START YOUR JOURNEY →</a>
       </section>
 
       <section class="split-panel-row">
-        <div class="split-panel placeholder-slot" style="background:#0d0d0d;" data-placeholder="YOUR PHOTO HERE
-1200×800, membership shot">
+        <div class="split-panel panel-photo" style="background-image:url('images/panel-membership.jpg');">
           <div class="content">
             <h3 class="display">Membership</h3>
             <a href="#/membership" class="btn btn-white">See what's included</a>
           </div>
         </div>
-        <div class="split-panel placeholder-slot" style="background:#2b2b2b;" data-placeholder="YOUR PHOTO HERE
-1200×800, community shot">
+        <div class="split-panel panel-photo" style="background-image:url('images/panel-train.jpg');">
           <div class="content">
             <h3 class="display">Train With Us</h3>
             <a href="#/auth" class="btn btn-white">Join free</a>
@@ -1588,36 +1601,11 @@ function renderPublicPage(route){
         <div class="product-grid full-bleed" id="home-pill-1-content"></div>
       </section>
 
-      <section class="section" style="padding:64px 0 0;">
-        <div style="padding-left:32px;">
-          <div class="pr-section-head"><h2 class="display" style="font-size:20px;">Wait, there's more…</h2></div>
-          <div class="pill-tabs" id="home-pill-2">
-            <button class="pill-tab active" onclick="setWaitTab(this,'guides')">Guides</button>
-            <button class="pill-tab" onclick="setWaitTab(this,'training')">Training</button>
-            <button class="pill-tab" onclick="setWaitTab(this,'nutrition')">Nutrition</button>
-            <button class="pill-tab" onclick="setWaitTab(this,'recovery')">Recovery</button>
-          </div>
-        </div>
-        <div class="product-grid full-bleed" id="home-pill-2-content"></div>
-      </section>
-
-      <section class="section">
-        <div class="wrap seo-block">
-          <h2>Predictive Training, Built From Real Lifting Data</h2>
-          <p>Fit Predictor analyses hundreds of data points from your training inputs, lifestyle, and recovery metrics to build a program personalised to you — not a generic plan copied from someone else's routine.</p>
-          <h3>Built in the weight room</h3>
-          <p>Every part of Fit Predictor exists because training data, tracked properly, makes people stronger, faster. From your first logged set to your hundredth, the platform adjusts your plan session-to-session rather than locking you into a fixed program that ignores how you're actually recovering.</p>
-          <h3>More than a training app</h3>
-          <p>Nutrition, sleep, injuries and body measurements — it's all under one roof, so you're not juggling five different apps to manage one body.</p>
-        </div>
-      </section>
-
       <section class="cta-band">
         <div class="wrap"><h2 class="display">Ready to train<br>on your own data?</h2><a href="#/auth" class="btn btn-green">Start training →</a></div>
       </section>
     `;
     renderHomePillContent('beginners');
-    renderWaitContent('guides');
   }
 
   if(route === 'science'){
